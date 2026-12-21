@@ -116,7 +116,6 @@ sarvajith@learning:~$ cat currently_exploring.txt
 
 <!-- ACTIVITY:START -->
 - **Dec 07** — Pushed to main in [TENET-AI](https://github.com/sarvajithsankar/TENET-AI)
-- **Nov 19** — Pushed to main in [sarvajithsankar](https://github.com/sarvajithsankar/sarvajithsankar)
 
 <sub>Recently updated: [TENET-AI](https://github.com/sarvajithsankar/TENET-AI) · Dec 07 · [sarvajithsankar.github.io](https://github.com/sarvajithsankar/sarvajithsankar.github.io) · Nov 11 · [neetcode-submissions](https://github.com/sarvajithsankar/neetcode-submissions) · Nov 06 · [schema_matching](https://github.com/sarvajithsankar/schema_matching) · Oct 26</sub>
 <!-- ACTIVITY:END -->
