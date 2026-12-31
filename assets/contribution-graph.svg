@@ -392,7 +392,7 @@
   <rect x="952" y="85" width="14" height="14" rx="3" fill="#10202B" fill-opacity="1"/>
   <rect x="952" y="102" width="14" height="14" rx="3" fill="#10202B" fill-opacity="1"/>
   <rect x="952" y="119" width="14" height="14" rx="3" fill="#10202B" fill-opacity="1"/>
-  <rect x="952" y="136" width="14" height="14" rx="3" fill="#0A0E1A" fill-opacity="0.42"/>
+  <rect x="952" y="136" width="14" height="14" rx="3" fill="#10202B" fill-opacity="1"/>
   <rect x="952" y="153" width="14" height="14" rx="3" fill="#0A0E1A" fill-opacity="0.42"/>
   <rect x="952" y="170" width="14" height="14" rx="3" fill="#0A0E1A" fill-opacity="0.42"/>
   <text x="38" y="96" font-size="9.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" fill-opacity="0.75">Mon</text>
