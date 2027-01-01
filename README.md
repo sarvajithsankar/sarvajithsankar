@@ -93,7 +93,7 @@ sarvajith@learning:~$ cat currently_exploring.txt
 ## 04 · Activity
 
 <!-- STATS:START -->
-<sub>**14** public repos · **179** contributions in 2026 · **3d** longest · live from public GitHub data</sub>
+<sub>**14** public repos · **0** contributions in 2027 · **0d** longest · live from public GitHub data</sub>
 <!-- STATS:END -->
 
 <p align="center">
@@ -115,9 +115,9 @@ sarvajith@learning:~$ cat currently_exploring.txt
 **Recent public activity**
 
 <!-- ACTIVITY:START -->
-- **Dec 07** — Pushed to main in [TENET-AI](https://github.com/sarvajithsankar/TENET-AI)
+- **Dec 07, 2026** — Pushed to main in [TENET-AI](https://github.com/sarvajithsankar/TENET-AI)
 
-<sub>Recently updated: [TENET-AI](https://github.com/sarvajithsankar/TENET-AI) · Dec 07 · [sarvajithsankar.github.io](https://github.com/sarvajithsankar/sarvajithsankar.github.io) · Nov 11 · [neetcode-submissions](https://github.com/sarvajithsankar/neetcode-submissions) · Nov 06 · [schema_matching](https://github.com/sarvajithsankar/schema_matching) · Oct 26</sub>
+<sub>Recently updated: [TENET-AI](https://github.com/sarvajithsankar/TENET-AI) · Dec 07, 2026 · [sarvajithsankar.github.io](https://github.com/sarvajithsankar/sarvajithsankar.github.io) · Nov 11, 2026 · [neetcode-submissions](https://github.com/sarvajithsankar/neetcode-submissions) · Nov 06, 2026 · [schema_matching](https://github.com/sarvajithsankar/schema_matching) · Oct 26, 2026</sub>
 <!-- ACTIVITY:END -->
 
 <details>
